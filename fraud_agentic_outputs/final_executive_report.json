@@ -1,0 +1,24 @@
+{
+    "executive_summary": "Bu rapor, sigorta şirketinin hasar dosyalarında dolandırıcılık riskini tahmin etmek amacıyla üç farklı makine öğrenmesi modelinin performansını değerlendirmektedir. Modellerin sonuçları, dolandırıcılık tespitinin zorluğunu ve her modelin güçlü ve zayıf yönlerini ortaya koymaktadır. Özellikle, dolandırıcılık sınıfının azınlık olması nedeniyle, model seçiminde dikkatli olunması gerekmektedir.",
+    "model_performance_interpretation": "Modellerin performansı, accuracy, precision, recall, F1 skoru ve ROC-AUC gibi metriklerle değerlendirilmiştir. Random Forest modeli en yüksek accuracy değerine sahipken, XGBoost ve LightGBM modelleri daha düşük precision ve recall değerleri göstermektedir. Bu durum, dolandırıcılık tespitinin zorluğunu ve azınlık sınıfın etkisini yansıtmaktadır.",
+    "cross_validation_interpretation": "5-fold cross-validation sonuçları, modellerin genel performansını değerlendirmek için önemlidir. Random Forest modeli, CV accuracy ve CV ROC-AUC değerlerinde en yüksek sonuçları verirken, XGBoost ve LightGBM modelleri daha düşük performans göstermektedir. Bu durum, modelin genelleme yeteneği hakkında bilgi vermektedir.",
+    "fraud_risk_interpretation": "Dolandırıcılık riski tahmininde, recall ve precision arasındaki trade-off önemlidir. Yüksek recall, dolandırıcılık vakalarının daha fazla tespit edilmesini sağlarken, düşük precision, yanlış pozitiflerin artmasına neden olabilir. Bu durum, operasyonel maliyetleri artırabilir. Dolayısıyla, dolandırıcılık tespitinde doğru dengeyi bulmak kritik öneme sahiptir.",
+    "optimized_model_interpretation": "Optimize edilmiş XGBoost modelinin performansı, başlangıç XGBoost modeline göre aşağıdaki gibi değişmiştir: Accuracy %807.1'den %856.0'a düşmüştür; Precision %18.94'ten %22.62'ye artmıştır; Recall %67.57'den %57.84'e düşmüştür; F1 skoru %29.59'dan %32.52'ye artmıştır; ROC-AUC ise %84.75'ten %84.79'a düşmüştür. Bu, optimize etmenin recall'u artırırken precision ve F1'i düşürdüğünü göstermektedir.",
+    "confusion_matrix_interpretation": "Confusion matrix verilmediği için, modelin doğru ve yanlış tahminlerinin dağılımı hakkında bilgi sağlanamamaktadır. Ancak, bu bilgi olmadan modelin performansını daha detaylı değerlendirmek mümkün değildir.",
+    "feature_importance_interpretation": "Modelin en önemli özellikleri arasında 'BasePolicy_Liability', 'Fault_Policy Holder' ve 'Fault_Third Party' gibi kategorik değişkenler yer almaktadır. Ancak, feature importance değerleri nedensellik anlamına gelmez ve bu özelliklerin dolandırıcılık riskini nasıl etkilediği konusunda daha fazla analiz gerekmektedir.",
+    "business_implications": "Model sonuçları, dolandırıcılık tespit süreçlerinin iyileştirilmesi ve operasyonel maliyetlerin azaltılması için önemli bilgiler sunmaktadır. Yanlış pozitiflerin azaltılması, operasyonel inceleme maliyetlerini düşürebilirken, gerçek dolandırıcılık vakalarının tespit edilmesi, kayıpların önlenmesine yardımcı olacaktır.",
+    "recommendations": [
+        "Model seçiminde iş hedeflerine ve hata maliyetlerine dikkat edilmelidir.",
+        "Precision ve recall arasındaki trade-off dikkate alınarak, dolandırıcılık tespitinde uygun bir eşik belirlenmelidir.",
+        "Modelin performansını artırmak için daha fazla veri ve özellik mühendisliği çalışmaları yapılmalıdır."
+    ],
+    "limitations": [
+        "Confusion matrix verilmediği için modelin detaylı performans analizi yapılamamıştır.",
+        "Feature importance değerleri nedensellik sunmamaktadır ve bu nedenle dikkatli yorumlanmalıdır."
+    ],
+    "next_steps": [
+        "Modelin performansını artırmak için daha fazla veri toplanmalı ve özellik mühendisliği yapılmalıdır.",
+        "Farklı model kombinasyonları ve ensemble yöntemleri denenmelidir.",
+        "Modelin sonuçları, operasyonel süreçlerle entegre edilerek gerçek zamanlı dolandırıcılık tespiti sağlanmalıdır."
+    ]
+}

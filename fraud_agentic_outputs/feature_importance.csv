@@ -1,0 +1,143 @@
+Feature,Importance
+categorical__BasePolicy_Liability,0.08720034
+categorical__Fault_Policy Holder,0.06872085
+categorical__Fault_Third Party,0.058118287
+numeric__Deductible,0.028297499
+categorical__PolicyType_Sedan - Liability,0.021042516
+categorical__PolicyType_Sedan - Collision,0.01512693
+categorical__BasePolicy_Collision,0.01128179
+categorical__Make_VW,0.010151132
+numeric__Year,0.010123688
+categorical__MonthClaimed_Jan,0.008972575
+categorical__AgeOfPolicyHolder_over 65,0.008880489
+categorical__MonthClaimed_Oct,0.008829697
+categorical__AgentType_External,0.008571985
+categorical__Month_Dec,0.00834209
+categorical__BasePolicy_All Perils,0.0082011195
+categorical__Make_Toyota,0.00810903
+categorical__Month_Sep,0.008054415
+categorical__MonthClaimed_Nov,0.008047517
+categorical__Month_Oct,0.007939793
+categorical__NumberOfCars_5 to 8,0.0077927937
+categorical__Days_Policy_Claim_15 to 30,0.007625699
+categorical__AgeOfPolicyHolder_36 to 40,0.0075721517
+categorical__PastNumberOfClaims_none,0.0075477487
+categorical__Month_Jan,0.0074674683
+categorical__AgeOfVehicle_6 years,0.0074246046
+categorical__PoliceReportFiled_No,0.0074162716
+categorical__Make_Chevrolet,0.0074160136
+categorical__MonthClaimed_Feb,0.0073907916
+categorical__Month_Feb,0.0072576967
+categorical__NumberOfSuppliments_more than 5,0.007212309
+categorical__AgeOfVehicle_more than 7,0.007146997
+categorical__NumberOfCars_3 to 4,0.0071034133
+categorical__MonthClaimed_Dec,0.006916232
+categorical__DayOfWeekClaimed_Monday,0.006849591
+categorical__MonthClaimed_Mar,0.0068143867
+categorical__VehiclePrice_more than 69000,0.006771017
+categorical__Days_Policy_Accident_15 to 30,0.006733673
+categorical__AgeOfPolicyHolder_51 to 65,0.006660503
+categorical__PastNumberOfClaims_1,0.0066567697
+categorical__MaritalStatus_Divorced,0.006651955
+categorical__PoliceReportFiled_Yes,0.00660678
+categorical__AgeOfPolicyHolder_41 to 50,0.0065886024
+categorical__Month_Jul,0.006573186
+categorical__DayOfWeek_Monday,0.0065668263
+categorical__MaritalStatus_Single,0.006513495
+numeric__RepNumber,0.006489614
+categorical__PolicyType_Sport - Collision,0.006464315
+categorical__Month_Nov,0.0064566294
+categorical__MonthClaimed_Jul,0.006442184
+categorical__Make_Saab,0.0063904417
+categorical__DayOfWeekClaimed_Tuesday,0.006279041
+categorical__DayOfWeek_Tuesday,0.006277476
+categorical__Make_Accura,0.006258063
+categorical__PastNumberOfClaims_more than 4,0.006232751
+categorical__PolicyType_Sedan - All Perils,0.0061579095
+categorical__VehiclePrice_20000 to 29000,0.0061539123
+categorical__AgeOfPolicyHolder_26 to 30,0.0061374437
+categorical__DayOfWeek_Wednesday,0.006102149
+categorical__AgeOfVehicle_new,0.006068219
+categorical__NumberOfSuppliments_3 to 5,0.0060452553
+categorical__MonthClaimed_Aug,0.006024874
+categorical__PastNumberOfClaims_2 to 4,0.005988736
+numeric__Age,0.005986536
+categorical__DayOfWeekClaimed_Wednesday,0.005980577
+categorical__VehicleCategory_Utility,0.0059797144
+categorical__VehiclePrice_less than 20000,0.0059538377
+categorical__Month_Apr,0.005942798
+categorical__DayOfWeekClaimed_Friday,0.005853962
+categorical__AccidentArea_Urban,0.005849061
+categorical__AgeOfPolicyHolder_16 to 17,0.0058091283
+categorical__NumberOfCars_1 vehicle,0.005801369
+categorical__Make_Mazda,0.005772706
+categorical__AccidentArea_Rural,0.005718235
+categorical__PolicyType_Utility - Collision,0.005686736
+categorical__Month_Jun,0.0056859916
+categorical__NumberOfSuppliments_none,0.0056800935
+categorical__DayOfWeek_Saturday,0.005653946
+categorical__MonthClaimed_Apr,0.005643415
+numeric__WeekOfMonth,0.0055975914
+categorical__Make_Mercury,0.0055551752
+categorical__MonthClaimed_May,0.005548512
+categorical__MonthClaimed_Sep,0.0055028927
+categorical__Make_Honda,0.0054797046
+numeric__DriverRating,0.0054761777
+categorical__AgeOfPolicyHolder_31 to 35,0.005438414
+categorical__DayOfWeek_Sunday,0.005438193
+categorical__NumberOfSuppliments_1 to 2,0.0054308563
+categorical__DayOfWeekClaimed_Thursday,0.005409107
+categorical__Make_Pontiac,0.0053908946
+categorical__Month_Aug,0.005364696
+numeric__WeekOfMonthClaimed,0.0053202594
+categorical__MonthClaimed_Jun,0.005316212
+categorical__Make_Ford,0.0052805482
+categorical__DayOfWeek_Thursday,0.005239886
+categorical__Month_Mar,0.005143323
+categorical__AgeOfVehicle_5 years,0.005095734
+categorical__DayOfWeek_Friday,0.005065102
+categorical__AgeOfVehicle_7 years,0.0049220603
+categorical__WitnessPresent_No,0.0048088576
+categorical__MaritalStatus_Married,0.0047933874
+categorical__Sex_Female,0.004789868
+categorical__VehiclePrice_30000 to 39000,0.0047575524
+categorical__AgeOfVehicle_2 years,0.0047533363
+categorical__Month_May,0.0047144117
+categorical__PolicyType_Utility - All Perils,0.004704519
+categorical__DayOfWeekClaimed_Saturday,0.0046922057
+categorical__VehiclePrice_40000 to 59000,0.004681604
+categorical__DayOfWeekClaimed_Sunday,0.0046710647
+categorical__Sex_Male,0.0046424833
+categorical__AgentType_Internal,0.004487528
+categorical__Make_Dodge,0.0044545704
+categorical__MaritalStatus_Widow,0.0042899605
+categorical__VehicleCategory_Sport,0.004229767
+categorical__Days_Policy_Accident_none,0.0042127375
+categorical__Days_Policy_Accident_more than 30,0.004152736
+categorical__NumberOfCars_2 vehicles,0.0041414276
+categorical__AgeOfVehicle_4 years,0.004061031
+categorical__VehicleCategory_Sedan,0.0039917473
+categorical__AgeOfVehicle_3 years,0.003915845
+categorical__AgeOfPolicyHolder_21 to 25,0.0038978418
+categorical__Make_Saturn,0.003781796
+categorical__PolicyType_Sport - All Perils,0.0034758276
+categorical__VehiclePrice_60000 to 69000,0.0034714078
+categorical__Days_Policy_Accident_8 to 15,0.0029219093
+categorical__WitnessPresent_Yes,0.0026275406
+categorical__Make_Nisson,0.0026059307
+categorical__DayOfWeekClaimed_0,0.0
+categorical__MonthClaimed_0,0.0
+categorical__Make_BMW,0.0
+categorical__Make_Jaguar,0.0
+categorical__Make_Mecedes,0.0
+categorical__Make_Lexus,0.0
+categorical__Make_Ferrari,0.0
+categorical__Make_Porche,0.0
+categorical__Days_Policy_Claim_8 to 15,0.0
+categorical__Days_Policy_Accident_1 to 7,0.0
+categorical__PolicyType_Utility - Liability,0.0
+categorical__PolicyType_Sport - Liability,0.0
+categorical__AgeOfPolicyHolder_18 to 20,0.0
+categorical__Days_Policy_Claim_none,0.0
+categorical__Days_Policy_Claim_more than 30,0.0
+categorical__NumberOfCars_more than 8,0.0

@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+langgraph
+langchain
+langchain-openai
+openai
+streamlit
+plotly
+matplotlib
+seaborn
+tabulate

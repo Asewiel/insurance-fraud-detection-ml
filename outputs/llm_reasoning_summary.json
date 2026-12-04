@@ -1,0 +1,5 @@
+{
+    "1_task_planning": "Agent 1 uses LLM reasoning to generate and validate the preprocessing plan.",
+    "2_result_interpretation": "Agent 3 uses LLM reasoning to interpret model metrics, cross-validation results and fraud-risk indicators.",
+    "3_business_action": "Agent 3 translates analytical results into business implications, recommendations and next steps."
+}

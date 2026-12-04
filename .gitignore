@@ -1,0 +1,22 @@
+
+# API anahtarı ve gizli bilgiler
+.streamlit/secrets.toml
+.env
+
+# Python sanal ortamı ve önbellek
+.venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter geçici dosyaları
+.ipynb_checkpoints/
+
+# IDE ayarları
+.idea/
+
+# Log dosyaları
+*.log
+
+# Eski yedek dosyalar
+app_backup.py
+proje_before_ui_upgrade.py
